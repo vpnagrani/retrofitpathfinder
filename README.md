@@ -2,6 +2,8 @@
 
 An Ireland-only homeowner retrofit MVP, with an SEAI-inspired interface and distinct branding. Homeowners record a dwelling profile, interview an OpenAI-powered guide, compare three dependency-aware scenarios, and save versioned contractor PDF briefs.
 
+**Stack:** Node.js, PostgreSQL + pgvector (SQLite for local preview), OpenAI Responses API, Google Cloud Run.
+
 See [the September funding and BER update](docs/UPGRADE-2026-09-10.md) for current cost methodology, funding routes, apartment support and synthetic BER limits. Existing saved PDFs remain unchanged; generate a new version for the updated figures.
 
 ## Project status
@@ -30,12 +32,6 @@ pnpm start
 ```
 
 On Windows use `Copy-Item .env.example .env`. Open **http://localhost:3000**. Choose “Explore example homes” on the public landing page to enter the local preview with two synthetic homes. Use **Preview governance** to inspect the administrator experience. Real API calls require an OpenAI API key in `.env`; restart after changing environment variables. Never paste keys into chat or commit them.
-
-This workstation's bundled pnpm can also be invoked with:
-
-```powershell
-& 'C:/Users/WELCOME/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/fallback/pnpm.cmd' start
-```
 
 ## What works
 
